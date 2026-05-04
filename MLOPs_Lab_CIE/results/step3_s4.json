@@ -1,0 +1,16 @@
+{
+ "health_endpoint": "/heartbeat",
+ "predict_endpoint": "/infer",
+ "port": 8888,
+ "health_response": {
+   "status": "operational",
+   "service": "CivilSpec API"
+ },
+ "test_input": {
+   "cement_kg": 381.2,
+   "water_ratio": 0.4,
+   "aggregate_size_mm": 11.4,
+   "curing_days": 12
+ },
+ "prediction": 30.410584626119057
+}

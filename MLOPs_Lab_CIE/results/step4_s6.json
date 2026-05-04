@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "civilspec-concrete-strength-mpa-predictor",
+    "version": 1,
+    "run_id": "cfb06d975f6944eb8761207e672efc02",
+    "source_metric": "rmse",
+    "source_metric_value": 0.0
+}

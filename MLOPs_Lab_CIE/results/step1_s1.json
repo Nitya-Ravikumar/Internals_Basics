@@ -1,0 +1,18 @@
+{
+    "experiment_name": "civilspec-concrete-strength-mpa",
+    "models": [
+        {
+            "name": "LinearRegression",
+            "mae": 2.33028559185274,
+            "rmse": 3.2793906022817487
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 3.6962511969565797,
+            "rmse": 4.308588390117204
+        }
+    ],
+    "best_model": "LinearRegression",
+    "best_metric_name": "rmse",
+    "best_metric_value": 3.2793906022817487
+}
